@@ -1,14 +1,14 @@
 title: Meppie
-tagline: A way automation can help you
+tagline: "Forward only. Rebuild, don't roll back."
 description: >-
-  Writing on End User Computing, Infrastructure as Code and DevOps.
+  Solution design for End User Computing, built with Infrastructure as Code.
   Notes, projects, and occasional deep dives by Jeroen Meppelink.
 url: https://meppie.eu
 baseurl: ""
 
 author:
   name: Jeroen Meppelink
-  bio: Lead Infrastructure Engineer — EUC, IaC, DevOps.
+  bio: "Lead Infrastructure Engineer and solution architect: EUC, IaC, DevOps."
   location: Hilversum, NL
   avatar: /assets/img/jeroen.jpg
 
